@@ -1,0 +1,4 @@
+﻿  VulkanTest.cpp
+D:\VulkanTest\VulkanTest\VulkanTest\VulkanTest.cpp(407,52): warning C4267: “=”: 从“size_t”转换到“uint32_t”，可能丢失数据
+D:\VulkanTest\VulkanTest\VulkanTest\VulkanTest.cpp(412,49): warning C4267: “=”: 从“size_t”转换到“uint32_t”，可能丢失数据
+  VulkanTest.vcxproj -> D:\VulkanTest\VulkanTest\x64\Debug\VulkanTest.exe
